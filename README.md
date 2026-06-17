@@ -61,10 +61,6 @@
 ## 📈 LeetCode Stats
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Pulkit_sikri?theme=dark&font=Baloo&ext=contest)
-## 🔥 LeetCode Activity
-
-![LeetCode Heatmap](https://leetcard.jacoblin.cool/Pulkit_sikri?theme=dark&font=Baloo&ext=heatmap)
-
 ---
 
 ## 📊 GitHub Stats
