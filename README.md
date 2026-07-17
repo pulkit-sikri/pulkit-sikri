@@ -1,22 +1,40 @@
-# Hi there 👋, I'm Pulkit Sikri
+<h1 align="center">Hi 👋, I'm Pulkit Sikri</h1>
 
-🎓 B.Tech Computer Science Engineering Student at MSIT
+<h3 align="center">Computer Science Undergraduate • Backend Development • DSA Enthusiast</h3>
 
-📚 5th Semester CSE Student | DSA & MERN Learner
+<p align="center">
+Building projects, solving problems, and learning something new every day.
+</p>
 
-💻 Passionate about Software Development and Problem Solving
+<p align="center">
+  <img src="banner.png" alt="Pulkit Sikri Banner" width="100%" />
+</p>
 
-🌱 Exploring Open Source Development
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pulkit-sikri&label=Profile%20Views&color=ff69b4&style=for-the-badge" />
+</p>
 
 ---
 
 ## 🚀 About Me
 
-- 🌱 Currently learning Data Structures & Algorithms
-- ☕ Working with Java, C, Python, and JavaScript
-- 🌐 Exploring Full Stack Development with the MERN Stack
-- 🔭 Interested in Open Source Contributions
-- 🎯 Goal: Improve problem-solving skills, contribute to open source, and build impactful software projects
+- 🎓 B.Tech Computer Science Engineering student at **MSIT**
+- 💻 Passionate about Software Development, Backend Development, and Problem Solving
+- ☕ Building applications using **Java** and **Spring Boot**
+- 🌱 Currently exploring the **MERN Stack**, **System Design**, and **Open Source**
+- 🔥 Solved **120+ LeetCode** problems
+- 🚀 Love building projects that solve real-world problems
+- 🎯 Aspiring Software Development Engineer
+
+---
+
+## 📈 Current Journey
+
+- ✅ Built my first major software project
+- 💻 Solving LeetCode consistently
+- 📚 Learning Backend Development with Spring Boot
+- 🌐 Exploring Full Stack Development
+- 🚀 Building better projects with every iteration
 
 ---
 
@@ -24,61 +42,129 @@
 
 ### Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,cpp,c,python,javascript" />
+</p>
 
-### Web Development
+### Backend
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+<p align="center">
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
+</p>
 
-### Core CS
+### Frontend
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Problem Solving
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,html,css" />
+</p>
 
-### Tools
+### Databases
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
 
----
+### Tools & Technologies
 
-## 📚 Current Focus
-
-- Data Structures & Algorithms
-- Competitive Programming
-- Open Source Contributions
-- Full Stack Development
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,maven" />
+</p>
 
 ---
 
-## 📈 LeetCode Stats
+## 🚀 Featured Projects
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Pulkit_sikri?theme=dark&font=Baloo&ext=contest)
+| Project | Description | Tech Stack |
+|----------|-------------|------------|
+| **CVLens** | AI-powered Resume Analyzer | Java, Spring Boot, MySQL |
+| **More Projects Coming Soon...** | Stay tuned! 🚀 | |
+
+---
+
+## 📚 Currently Learning
+
+- 🌱 Spring Boot
+- 🌱 MERN Stack
+- 🌱 Advanced Data Structures & Algorithms
+- 🌱 REST APIs
+- 🌱 System Design
+- 🌱 Open Source Development
+
+---
+
+## 🎯 Goals for 2026
+
+- 🚀 Solve **300+ LeetCode** problems
+- 💼 Secure a Software Development Internship
+- 🌍 Make my first Open Source contribution
+- 📦 Build multiple production-ready projects
+
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pulkit-sikri&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pulkit-sikri&layout=compact&theme=tokyonight)
-
----
-
-## 📫 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulkit-sikri)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Pulkit_sikri/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pulkit-sikri-032921315/)
+<p align="center">
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=pulkit-sikri&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=pulkit-sikri&layout=compact&theme=github_dark&hide_border=true" />
+</p>
 
 ---
 
-⭐ Always Learning, Always Building
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pulkit-sikri&theme=github-dark&hide_border=true" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pulkit-sikri&theme=github-compact&hide_border=true" />
+</p>
+
+---
+
+## 💻 LeetCode
+
+<p align="center">
+  <img width="650" src="https://leetcard.jacoblin.cool/Pulkit_sikri?theme=dark&font=Karma&ext=contest,heatmap" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/pulkit-sikri">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+<a href="https://leetcode.com/u/Pulkit_sikri/">
+<img src="https://cdn.simpleicons.org/leetcode/FFA116" height="48"/>
+</a>
+
+<a href="https://www.linkedin.com/in/pulkit-sikri-032921315/">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+### 💭 Quote
+
+> **"Progress over perfection. Consistency over intensity."**
+
+</p>
+
+---
+
+<p align="center">
+⭐ Thanks for visiting my profile!<br>
+Always learning, building, and improving one project at a time.
+</p>
