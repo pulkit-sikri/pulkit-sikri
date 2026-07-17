@@ -1,13 +1,7 @@
-<h1 align="center">Hi 👋, I'm Pulkit Sikri</h1>
 
-<h3 align="center">Computer Science Undergraduate • Backend Development • DSA Enthusiast</h3>
 
 <p align="center">
-Building projects, solving problems, and learning something new every day.
-</p>
-
-<p align="center">
-  <img src="banner.png" alt="Pulkit Sikri Banner" width="100%" />
+  <img src="banner2.png" alt="Pulkit Sikri Banner" width="100%" />
 </p>
 
 <p align="center">
