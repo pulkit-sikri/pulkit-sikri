@@ -4,35 +4,32 @@
   <img src="banner2.png" alt="Pulkit Sikri Banner" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pulkit-sikri&label=Profile%20Views&color=ff69b4&style=for-the-badge" />
-</p>
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🎓 B.Tech Computer Science Engineering student at **MSIT**
-- 💻 Passionate about Software Development, Backend Development, and Problem Solving
-- ☕ Building applications using **Java** and **Spring Boot**
-- 🌱 Currently exploring the **MERN Stack**, **System Design**, and **Open Source**
-- 🔥 Solved **120+ LeetCode** problems
-- 🚀 Love building projects that solve real-world problems
-- 🎯 Aspiring Software Development Engineer
-
----
-
-## 📈 Current Journey
-
-- ✅ Built my first major software project
-- 💻 Solving LeetCode consistently
-- 📚 Learning Backend Development with Spring Boot
-- 🌐 Exploring Full Stack Development
-- 🚀 Building better projects with every iteration
+-  B.Tech Computer Science Engineering student at **MSIT**
+-  Passionate about Software Development, Backend Development, and Problem Solving
+-  Building applications using **Java** and **Spring Boot**
+-  Currently exploring the **MERN Stack**, **System Design**, and **Open Source**
+-  Solved **120+ LeetCode** problems
+-  Love building projects that solve real-world problems
+-  Aspiring Software Development Engineer
 
 ---
 
-## 🛠️ Tech Stack
+## Current Journey
+
+-  Built my first major software project
+-  Solving LeetCode consistently
+-  Learning Backend Development with Spring Boot
+-  Exploring Full Stack Development
+-  Building better projects with every iteration
+
+---
+
+##  Tech Stack
 
 ### Languages
 
@@ -66,7 +63,7 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Description | Tech Stack |
 |----------|-------------|------------|
@@ -75,27 +72,27 @@
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 
-- 🌱 Spring Boot
-- 🌱 MERN Stack
-- 🌱 Advanced Data Structures & Algorithms
-- 🌱 REST APIs
-- 🌱 System Design
-- 🌱 Open Source Development
-
----
-
-## 🎯 Goals for 2026
-
-- 🚀 Solve **300+ LeetCode** problems
-- 💼 Secure a Software Development Internship
-- 🌍 Make my first Open Source contribution
-- 📦 Build multiple production-ready projects
+-  Spring Boot
+-  MERN Stack
+-  Advanced Data Structures & Algorithms
+-  REST APIs
+-  System Design
+-  Open Source Development
 
 ---
 
-## 📊 GitHub Stats
+##  Goals for 2026
+
+-  Solve **300+ LeetCode** problems
+-  Secure a Software Development Internship
+-  Make my first Open Source contribution
+-  Build multiple production-ready projects
+
+---
+
+##  GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=pulkit-sikri&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
@@ -104,7 +101,7 @@
 
 ---
 
-## 🔥 GitHub Streak
+##  GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=pulkit-sikri&theme=github-dark&hide_border=true" />
@@ -112,7 +109,7 @@
 
 ---
 
-## 📈 Contribution Graph
+##  Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=pulkit-sikri&theme=github-compact&hide_border=true" />
@@ -120,7 +117,7 @@
 
 ---
 
-## 💻 LeetCode
+##  LeetCode
 
 <p align="center">
   <img width="650" src="https://leetcard.jacoblin.cool/Pulkit_sikri?theme=dark&font=Karma&ext=contest,heatmap" />
@@ -128,7 +125,7 @@
 
 ---
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 <p align="center">
 
@@ -149,16 +146,6 @@
 ---
 
 <p align="center">
-
-### 💭 Quote
-
-> **"Progress over perfection. Consistency over intensity."**
-
-</p>
-
----
-
-<p align="center">
-⭐ Thanks for visiting my profile!<br>
+Thanks for visiting my profile!<br>
 Always learning, building, and improving one project at a time.
 </p>
