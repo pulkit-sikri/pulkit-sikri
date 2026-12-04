@@ -4,7 +4,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
- <em>-  B.Tech Computer Science Engineering student at **MSIT**
+- <em>-  B.Tech Computer Science Engineering student at **MSIT**
 -  Passionate about Software Development, Backend Development, and Problem Solving
 -  Building applications using **Java** and **Spring Boot**
 -  Currently exploring the **MERN Stack**, **System Design**, and **Open Source**
